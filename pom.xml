@@ -40,7 +40,7 @@
                 <artifactId>standalone-bom</artifactId>
                 <type>pom</type>
                 <scope>import</scope>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
@@ -48,7 +48,7 @@
                 <artifactId>fasterxml-bom</artifactId>
                 <type>pom</type>
                 <scope>import</scope>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>

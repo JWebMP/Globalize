@@ -33,15 +33,15 @@ import com.jwebmp.core.services.IPageConfigurator;
         pluginArtifactId = "globalize",
         pluginModuleName = "com.jwebmp.plugins.globalize.cultures",
         pluginStatus = PluginStatus.Released)
-@TsDependency(value = "globalize", version = "*")
-@NgScript(value = "globalize/dist/globalize-runtime.js", sortOrder = 5)
-@NgScript(value = "globalize/dist/globalize-runtime/currency.js", sortOrder = 6)
-@NgScript(value = "globalize/dist/globalize-runtime/date.js", sortOrder = 7)
-@NgScript(value = "globalize/dist/globalize-runtime/message.js", sortOrder = 8)
-@NgScript(value = "globalize/dist/globalize-runtime/number.js", sortOrder = 9)
-@NgScript(value = "globalize/dist/globalize-runtime/plural.js", sortOrder = 10)
-@NgScript(value = "globalize/dist/globalize-runtime/relative-time.js", sortOrder = 11)
-@NgScript(value = "globalize/dist/globalize-runtime/unit.js", sortOrder = 12)
+@TsDependency(value = "globalize", version = "^1.7.1")
+@NgScript(value = "node_modules/globalize/dist/globalize-runtime.js", sortOrder = 5)
+@NgScript(value = "node_modules/globalize/dist/globalize-runtime/currency.js", sortOrder = 6)
+@NgScript(value = "node_modules/globalize/dist/globalize-runtime/date.js", sortOrder = 7)
+@NgScript(value = "node_modules/globalize/dist/globalize-runtime/message.js", sortOrder = 8)
+@NgScript(value = "node_modules/globalize/dist/globalize-runtime/number.js", sortOrder = 9)
+@NgScript(value = "node_modules/globalize/dist/globalize-runtime/plural.js", sortOrder = 10)
+@NgScript(value = "node_modules/globalize/dist/globalize-runtime/relative-time.js", sortOrder = 11)
+@NgScript(value = "node_modules/globalize/dist/globalize-runtime/unit.js", sortOrder = 12)
 public class GlobalizePageConfigurator implements IPageConfigurator<GlobalizePageConfigurator> {
     private static boolean enabled = true;
 
